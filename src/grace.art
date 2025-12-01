@@ -71,7 +71,7 @@ export module [
         write {
             import 'mimetypes!
             serve.port:18966
-        } ++ as.code body ws
+        } ++ express body ws
 
         pid: execute.async.args:@[ws] sys\binary
         webview.debug.title: "Grace — Untitled.js" {http://localhost:18966}
