@@ -1,6 +1,6 @@
 entry: {src/grace}
 executable: {src/cli}
-requires: [> 0.9.83]
+requires: [> 0.11.0]
 depends: [
     [mimetypes >= 0.0.4]
 ]
