@@ -23,9 +23,9 @@ openFile: function [][
     not? throws? [
         eval render.template {
             window.V.openFile(
-                `<||= filepath ||>`,
-                `<||= read filepath ||>`, 
-                `<||= getIdealSyntax filepath ||>`
+                `<| filepath |>`,
+                `<| read filepath |>`, 
+                `<| getIdealSyntax filepath |>`
             );
         }
     ]
